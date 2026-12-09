@@ -56,7 +56,7 @@ window.CONTENT = {
       ["Stack", "React Native, Expo, TypeScript"],
     ],
     links: [
-      { label: "Live demo", href: "goodgame-demo/" }, // browser build from the goodgame-app online-demo branch
+      { label: "Live demo", href: "goodgame-demo/" }, // browser build from the goodgame-app web-demo branch
       { label: "Website", href: "goodgame-site/" },
       { label: "Code on GitHub", href: "https://github.com/laurenlambrecht/Goodgame-app" },
     ],
