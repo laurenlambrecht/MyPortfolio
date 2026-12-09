@@ -52,12 +52,12 @@ window.CONTENT = {
     title: "Good_Game_",
     pitch: "A pickup-sports app prototype for finding, joining and _actually showing up_ to local games.",
     statline: [
-      ["Stage", "Working prototype"],
+      ["Stage", "In beta on TestFlight"],
       ["Stack", "React Native, Expo, TypeScript"],
     ],
     links: [
       { label: "Live demo", href: "goodgame-demo/" }, // browser build from the goodgame-app web-demo branch
-      { label: "Website", href: "goodgame-site/" },
+      { label: "Website", href: "https://www.joingoodgame.com" },
       { label: "Code on GitHub", href: "https://github.com/laurenlambrecht/Goodgame-app" },
     ],
     hero: { src: "assets/goodgame/play.jpg", alt: "GoodGame Play tab on an iPhone", title: "Play tab", need: "Screenshot: Play tab, iPhone portrait" },
@@ -81,13 +81,13 @@ window.CONTENT = {
     web: {
       src: "assets/projects/goodgame-web.jpg",
       alt: "GoodGame landing page with the headline Go Play Outside",
-      caption: "I also built a landing page to pitch the concept. Any numbers on it are mock-ups, not results.",
+      caption: "I also built a landing page to pitch the concept, now live at joingoodgame.com. Any numbers on it are mock-ups, not results.",
     },
 
     role: {
       heading: "What's Next:",
       body:
-        "GoodGame is an independent passion project that I've taken from initial concept to a working mobile prototype. I identified the problem, developed the product strategy, designed the user experience, and built the app using React Native, Expo, and Claude Code. The app currently runs in the iOS Simulator, with interactive features and simulated user data. I'm continuing to refine the app and planning on a fully functional launch within next couple of months.",
+        "GoodGame is an independent passion project that I've taken from initial concept to a working mobile prototype. I identified the problem, developed the product strategy, designed the user experience, and built the app using React Native, Expo, and Claude Code. The app is now in beta on TestFlight, with real accounts, friends, game chats and real pickup games, and it has its own website at joingoodgame.com. You can also try it in your browser with the live demo. I'm continuing to refine the app and getting it ready for the App Store.",
     },
 
     solution: {
